@@ -26,7 +26,7 @@ data:
 ###########################################################
 model_type: symAudioDec
 train_mode: denoise
-initial: exp/autoencoder/symAD_vctk_48000_hop300/checkpoint-200000steps.pkl # for model initialization
+initial: external/AudioDec/exp/autoencoder/symAD_vctk_48000_hop300/checkpoint-200000steps.pkl # for model initialization
 
 generator_params:
     input_channels: 1

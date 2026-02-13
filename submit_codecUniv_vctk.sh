@@ -90,8 +90,8 @@ if [ "${start}" -le 3 ] && [ "${stop}" -ge 3 ]; then
     python codecTest.py \
     --subset ${test_subset} \
     --subset_num ${subset_num} \
-    --encoder exp/${autoencoder}/checkpoint-${encoder_checkpoint}steps.pkl \
-    --decoder exp/${autoencoder}/checkpoint-$((${encoder_checkpoint}+${decoder_checkpoint}))steps.pkl \
+    --encoder external/AudioDec/exp/${autoencoder}/checkpoint-${encoder_checkpoint}steps.pkl \
+    --decoder external/AudioDec/exp/${autoencoder}/checkpoint-$((${encoder_checkpoint}+${decoder_checkpoint}))steps.pkl \
     --output_dir output/${autoencoder}
 fi
 
@@ -101,8 +101,8 @@ if [ "${start}" -le 4 ] && [ "${stop}" -ge 4 ]; then
     python codecTest.py \
     --subset ${test_subset} \
     --subset_num ${subset_num} \
-    --encoder exp/${autoencoder}/checkpoint-${encoder_checkpoint}steps.pkl \
-    --decoder exp/${vocoder}/checkpoint-${decoder_checkpoint}steps.pkl \
+    --encoder external/AudioDec/exp/${autoencoder}/checkpoint-${encoder_checkpoint}steps.pkl \
+    --decoder external/AudioDec/exp/${vocoder}/checkpoint-${decoder_checkpoint}steps.pkl \
     --output_dir output/${vocoder}
 fi
 

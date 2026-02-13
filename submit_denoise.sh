@@ -55,7 +55,7 @@ fi
 
 # stage 1
 if echo ${stage} | grep -q 1; then
-    resume=exp/${encoder}/checkpoint-${resumepoint}steps.pkl
+    resume=external/AudioDec/exp/${encoder}/checkpoint-${resumepoint}steps.pkl
     echo "Resume from ${resume}"
     config_name="config/${encoder}.yaml"
     python codecTrain.py -c ${config_name} --tag ${encoder} --resume ${resume} \
@@ -66,7 +66,7 @@ fi
 if echo ${stage} | grep -q 2; then
     echo "Denoising Testing"
     python codecTest.py --subset ${subset} \
-    --encoder exp/${encoder}/checkpoint-${encoder_checkpoint}steps.pkl \
-    --decoder exp/${decoder}/checkpoint-${decoder_checkpoint}steps.pkl \
+    --encoder external/AudioDec/exp/${encoder}/checkpoint-${encoder_checkpoint}steps.pkl \
+    --decoder external/AudioDec/exp/${decoder}/checkpoint-${decoder_checkpoint}steps.pkl \
     --output_dir output/${encoder}
 fi

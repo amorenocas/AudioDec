@@ -158,10 +158,10 @@ mel_loss_params:
   window: hann_window
 model_type: symAudioDec
 num_workers: 2
-outdir: exp/autoencoder/symAD_vctk_48000_hop300
+outdir: external/AudioDec/exp/autoencoder/symAD_vctk_48000_hop300
 paradigm: efficient
 pin_memory: true
-resume: exp/autoencoder/symAD_vctk_48000_hop300/checkpoint-200000steps.pkl
+resume: external/AudioDec/exp/autoencoder/symAD_vctk_48000_hop300/checkpoint-200000steps.pkl
 sampling_rate: 48000
 save_interval_steps: 100000
 seed: 1337

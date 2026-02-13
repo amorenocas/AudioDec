@@ -111,68 +111,68 @@ def assign_model(model):
         sample_rate = 24000
         tx_steps = 500000
         rx_steps = 500000
-        encoder_checkpoint = os.path.join('exp', 'autoencoder', 'symAD_libritts_24000_hop300', f"checkpoint-{tx_steps}steps.pkl")
-        decoder_checkpoint = os.path.join('exp', 'vocoder', 'AudioDec_v1_symAD_libritts_24000_hop300_clean', f"checkpoint-{rx_steps}steps.pkl") 
+        encoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symAD_libritts_24000_hop300', f"checkpoint-{tx_steps}steps.pkl")
+        decoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'vocoder', 'AudioDec_v1_symAD_libritts_24000_hop300_clean', f"checkpoint-{rx_steps}steps.pkl") 
     elif model == 'libritts_sym':
         sample_rate = 24000
         tx_steps = 500000
         rx_steps = 1000000
-        encoder_checkpoint = os.path.join('exp', 'autoencoder', 'symAD_libritts_24000_hop300', f"checkpoint-{tx_steps}steps.pkl")
-        decoder_checkpoint = os.path.join('exp', 'autoencoder', 'symAD_libritts_24000_hop300', f"checkpoint-{rx_steps}steps.pkl")
+        encoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symAD_libritts_24000_hop300', f"checkpoint-{tx_steps}steps.pkl")
+        decoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symAD_libritts_24000_hop300', f"checkpoint-{rx_steps}steps.pkl")
     elif model == 'vctk_v1':
         sample_rate = 48000
         tx_steps = 200000
         rx_steps = 500000
-        encoder_checkpoint = os.path.join('exp', 'autoencoder', 'symAD_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
-        decoder_checkpoint = os.path.join('exp', 'vocoder', 'AudioDec_v1_symAD_vctk_48000_hop300_clean', f"checkpoint-{rx_steps}steps.pkl") 
+        encoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symAD_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
+        decoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'vocoder', 'AudioDec_v1_symAD_vctk_48000_hop300_clean', f"checkpoint-{rx_steps}steps.pkl") 
     elif model == 'vctk_sym':
         sample_rate = 48000
         tx_steps = 200000
         rx_steps = 700000
-        encoder_checkpoint = os.path.join('exp', 'autoencoder', 'symAD_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
-        decoder_checkpoint = os.path.join('exp', 'autoencoder', 'symAD_vctk_48000_hop300', f"checkpoint-{rx_steps}steps.pkl") 
+        encoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symAD_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
+        decoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symAD_vctk_48000_hop300', f"checkpoint-{rx_steps}steps.pkl")
     elif model == 'vctk_v0':
         sample_rate = 48000
         tx_steps = 200000
         rx_steps = 500000
-        encoder_checkpoint = os.path.join('exp', 'autoencoder', 'symAD_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
-        decoder_checkpoint = os.path.join('exp', 'vocoder', 'AudioDec_v0_symAD_vctk_48000_hop300_clean', f"checkpoint-{rx_steps}steps.pkl") 
+        encoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symAD_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
+        decoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'vocoder', 'AudioDec_v0_symAD_vctk_48000_hop300_clean', f"checkpoint-{rx_steps}steps.pkl")
     elif model == 'vctk_v2':
         sample_rate = 48000
         tx_steps = 200000
         rx_steps = 500000
-        encoder_checkpoint = os.path.join('exp', 'autoencoder', 'symAD_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
-        decoder_checkpoint = os.path.join('exp', 'vocoder', 'AudioDec_v2_symAD_vctk_48000_hop300_clean', f"checkpoint-{rx_steps}steps.pkl") 
+        encoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symAD_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
+        decoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'vocoder', 'AudioDec_v2_symAD_vctk_48000_hop300_clean', f"checkpoint-{rx_steps}steps.pkl")
     elif model == 'vctk_denoise':
         sample_rate = 48000
         tx_steps = 200000
         rx_steps = 500000
-        encoder_checkpoint = os.path.join('exp', 'denoise', 'symAD_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
-        decoder_checkpoint = os.path.join('exp', 'vocoder', 'AudioDec_v1_symAD_vctk_48000_hop300_clean', f"checkpoint-{rx_steps}steps.pkl")
+        encoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'denoise', 'symAD_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
+        decoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'vocoder', 'AudioDec_v1_symAD_vctk_48000_hop300_clean', f"checkpoint-{rx_steps}steps.pkl")
     elif model == 'vctk_univ':
         sample_rate = 48000
         tx_steps = 500000
         rx_steps = 500000
-        encoder_checkpoint = os.path.join('exp', 'autoencoder', 'symADuniv_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
-        decoder_checkpoint = os.path.join('exp', 'vocoder', 'AudioDec_v3_symADuniv_vctk_48000_hop300_clean', f"checkpoint-{rx_steps}steps.pkl")
+        encoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symADuniv_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
+        decoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'vocoder', 'AudioDec_v3_symADuniv_vctk_48000_hop300_clean', f"checkpoint-{rx_steps}steps.pkl")
     elif model == 'vctk_univ_sym':
         sample_rate = 48000
         tx_steps = 500000
         rx_steps = 1000000
-        encoder_checkpoint = os.path.join('exp', 'autoencoder', 'symADuniv_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
-        decoder_checkpoint = os.path.join('exp', 'autoencoder', 'symADuniv_vctk_48000_hop300', f"checkpoint-{rx_steps}steps.pkl")
+        encoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symADuniv_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
+        decoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symADuniv_vctk_48000_hop300', f"checkpoint-{rx_steps}steps.pkl")
     elif model == 'vctk_activate_sym':
         sample_rate = 48000
         tx_steps = 200000
         rx_steps = 700000
-        encoder_checkpoint = os.path.join('exp', 'autoencoder', 'symAAD_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
-        decoder_checkpoint = os.path.join('exp', 'autoencoder', 'symAAD_vctk_48000_hop300', f"checkpoint-{rx_steps}steps.pkl")
+        encoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symAAD_vctk_48000_hop300', f"checkpoint-{tx_steps}steps.pkl")
+        decoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symAAD_vctk_48000_hop300', f"checkpoint-{rx_steps}steps.pkl")
     elif model == 'vctk_c16h320_sym':
         sample_rate = 48000
         tx_steps = 500000
         rx_steps = 1000000
-        encoder_checkpoint = os.path.join('exp', 'autoencoder', 'symAD_c16_vctk_48000_hop320', f"checkpoint-{tx_steps}steps.pkl")
-        decoder_checkpoint = os.path.join('exp', 'autoencoder', 'symAD_c16_vctk_48000_hop320', f"checkpoint-{rx_steps}steps.pkl")
+        encoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symAD_c16_vctk_48000_hop320', f"checkpoint-{tx_steps}steps.pkl")
+        decoder_checkpoint = os.path.join('external', 'AudioDec', 'exp', 'autoencoder', 'symAD_c16_vctk_48000_hop320', f"checkpoint-{rx_steps}steps.pkl")
     else:
         raise NotImplementedError(f'Model {model} is not supported!')
     

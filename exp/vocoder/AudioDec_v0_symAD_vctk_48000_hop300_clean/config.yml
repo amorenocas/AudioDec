@@ -1,4 +1,4 @@
-analyzer: exp/autoencoder/symAD_vctk_48000_hop300/checkpoint-200000steps.pkl
+analyzer: external/AudioDec/exp/autoencoder/symAD_vctk_48000_hop300/checkpoint-200000steps.pkl
 batch_length: 9600
 batch_size: 16
 config: config/vocoder/AudioDec_v0_symAD_vctk_48000_hop300_clean.yaml
@@ -123,7 +123,7 @@ generator_params:
   - 3
   - 7
   - 11
-  stats: stats/symAD_vctk_48000_hop300_clean.npy
+  stats: external/AudioDec/stats/symAD_vctk_48000_hop300_clean.npy
   upsample_kernel_sizes:
   - 10
   - 10
@@ -166,7 +166,7 @@ mel_loss_params:
   window: hann_window
 model_type: HiFiGAN
 num_workers: 2
-outdir: exp/vocoder/AudioDec_v0_symAD_vctk_48000_hop300_clean
+outdir: external/AudioDec/exp/vocoder/AudioDec_v0_symAD_vctk_48000_hop300_clean
 pin_memory: true
 resume: ''
 sampling_rate: 48000

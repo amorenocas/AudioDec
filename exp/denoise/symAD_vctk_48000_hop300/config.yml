@@ -137,7 +137,7 @@ generator_scheduler_params:
   gamma: 1.0
   step_size: 200000
 generator_scheduler_type: StepLR
-initial: exp/autoencoder/symAD_vctk_48000_hop300/checkpoint-200000steps.pkl
+initial: external/AudioDec/exp/autoencoder/symAD_vctk_48000_hop300/checkpoint-200000steps.pkl
 lambda_adv: 1.0
 lambda_feat_match: 2.0
 lambda_mel_loss: 45.0
@@ -157,7 +157,7 @@ mel_loss_params:
   window: hann
 model_type: symAudioDec
 num_workers: 2
-outdir: exp/denoise/symAD_vctk_48000_hop300
+outdir: external/AudioDec/exp/denoise/symAD_vctk_48000_hop300
 pin_memory: true
 resume: ''
 sampling_rate: 48000

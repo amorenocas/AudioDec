@@ -159,7 +159,7 @@ mel_loss_params:
   window: hann_window
 model_type: symAudioDec
 num_workers: 2
-outdir: exp/autoencoder/symAAD_vctk_48000_hop300
+outdir: external/AudioDec/exp/autoencoder/symAAD_vctk_48000_hop300
 paradigm: efficient
 pin_memory: true
 resume: ''

@@ -153,7 +153,7 @@ mel_loss_params:
   window: hann
 model_type: symAudioDec
 num_workers: 2
-outdir: exp/autoencoder/symAD_libritts_24000_hop300
+outdir: external/AudioDec/exp/autoencoder/symAD_libritts_24000_hop300
 paradigm: efficient
 pin_memory: true
 resume: ''

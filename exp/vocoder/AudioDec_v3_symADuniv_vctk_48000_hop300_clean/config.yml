@@ -1,4 +1,4 @@
-analyzer: exp/autoencoder/symADuniv_vctk_48000_hop300/checkpoint-500000steps.pkl
+analyzer: external/AudioDec/exp/autoencoder/symADuniv_vctk_48000_hop300/checkpoint-500000steps.pkl
 batch_length: 9600
 batch_size: 16
 config: config/vocoder/AudioDec_v3_symADuniv_vctk_48000_hop300_clean.yaml
@@ -132,7 +132,7 @@ generator_params:
     - 5
   resblock_kernel_sizes:
   - 11
-  stats: stats/symADuniv_vctk_48000_hop300_clean.npy
+  stats: external/AudioDec/stats/symADuniv_vctk_48000_hop300_clean.npy
   upsample_kernel_sizes:
   - 10
   - 10
@@ -175,7 +175,7 @@ mel_loss_params:
   window: hann_window
 model_type: UnivNet
 num_workers: 2
-outdir: exp/vocoder/AudioDec_v3_symADuniv_vctk_48000_hop300_clean
+outdir: external/AudioDec/exp/vocoder/AudioDec_v3_symADuniv_vctk_48000_hop300_clean
 pin_memory: true
 resume: ''
 sampling_rate: 48000

@@ -23,7 +23,7 @@ data:
 ###########################################################
 model_type: HiFiGAN
 train_mode: vocoder
-analyzer: exp/autoencoder/symAD_vctk_48000_hop300/checkpoint-200000steps.pkl
+analyzer: external/AudioDec/exp/autoencoder/symAD_vctk_48000_hop300/checkpoint-200000steps.pkl
 
 generator_params:
     in_channels: 64                       # Number of input channels.
@@ -44,7 +44,7 @@ generator_params:
     nonlinear_activation_params:          # Nonlinear activation paramters.
         negative_slope: 0.1
     use_weight_norm: true                 # Whether to apply weight normalization.
-    stats: stats/symAD_vctk_48000_hop300_clean.npy
+    stats: external/AudioDec/stats/symAD_vctk_48000_hop300_clean.npy
 
 discriminator_params:
     scales: 3                              # Number of multi-scale discriminator.

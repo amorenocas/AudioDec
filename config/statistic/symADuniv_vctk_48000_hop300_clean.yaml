@@ -21,5 +21,5 @@ data:
 ###########################################################
 #                    STATISTIC SETTING                    #
 ###########################################################
-analyzer: exp/autoencoder/symADuniv_vctk_48000_hop300/checkpoint-500000steps.pkl
-stats: stats/symADuniv_vctk_48000_hop300_clean.npy
+analyzer: external/AudioDec/exp/autoencoder/symADuniv_vctk_48000_hop300/checkpoint-500000steps.pkl
+stats: external/AudioDec/stats/symADuniv_vctk_48000_hop300_clean.npy

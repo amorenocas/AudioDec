@@ -142,21 +142,21 @@ All pre-trained models can be accessed via [exp](https://github.com/facebookrese
 
 | AutoEncoder | Corpus | Fs | Bitrate | Path |  
 |---  |---  |---  |---  |---  |
-| symAD | VCTK | 48 kHz | 24 kbps | `exp/autoencoder/symAD_c16_vctk_48000_hop320`  |
-| symAAD | VCTK | 48 kHz | 12.8 kbps  | `exp/autoencoder/symAAD_vctk_48000_hop300`  |
-| symAD | VCTK | 48 kHz | 12.8 kbps | `exp/autoencoder/symAD_vctk_48000_hop300`  |
-| symAD_univ | VCTK | 48 kHz | 12.8 kbps  | `exp/autoencoder/symADuniv_vctk_48000_hop300`  |
-| symAD | LibriTTS | 24 kHz | 6.4 kbps  | `exp/autoencoder/symAD_libritts_24000_hop300`  |
+| symAD | VCTK | 48 kHz | 24 kbps | `external/AudioDec/exp/autoencoder/symAD_c16_vctk_48000_hop320`  |
+| symAAD | VCTK | 48 kHz | 12.8 kbps  | `external/AudioDec/exp/autoencoder/symAAD_vctk_48000_hop300`  |
+| symAD | VCTK | 48 kHz | 12.8 kbps | `external/AudioDec/exp/autoencoder/symAD_vctk_48000_hop300`  |
+| symAD_univ | VCTK | 48 kHz | 12.8 kbps  | `external/AudioDec/exp/autoencoder/symADuniv_vctk_48000_hop300`  |
+| symAD | LibriTTS | 24 kHz | 6.4 kbps  | `external/AudioDec/exp/autoencoder/symAD_libritts_24000_hop300`  |
 
 
 
 | Vocoder | Corpus | Fs | Path |
 |---  |---  |---  |---  |
-| AD v0 | VCTK | 48 kHz | `exp/vocoder/AudioDec_v0_symAD_vctk_48000_hop300_clean` |
-| AD v1 | VCTK | 48 kHz | `exp/vocoder/AudioDec_v1_symAD_vctk_48000_hop300_clean` |
-| AD v2 | VCTK | 48 kHz | `exp/vocoder/AudioDec_v2_symAD_vctk_48000_hop300_clean` |
-| AD_univ | VCTK | 48 kHz | `exp/vocoder/AudioDec_v3_symADuniv_vctk_48000_hop300_clean` |
-| AD v1 | LibriTTS | 24 kHz | `exp/vocoder/AudioDec_v1_symAD_libritts_24000_hop300_clean` |
+| AD v0 | VCTK | 48 kHz | `external/AudioDec/exp/vocoder/AudioDec_v0_symAD_vctk_48000_hop300_clean` |
+| AD v1 | VCTK | 48 kHz | `external/AudioDec/exp/vocoder/AudioDec_v1_symAD_vctk_48000_hop300_clean` |
+| AD v2 | VCTK | 48 kHz | `external/AudioDec/exp/vocoder/AudioDec_v2_symAD_vctk_48000_hop300_clean` |
+| AD_univ | VCTK | 48 kHz | `external/AudioDec/exp/vocoder/AudioDec_v3_symADuniv_vctk_48000_hop300_clean` |
+| AD v1 | LibriTTS | 24 kHz | `external/AudioDec/exp/vocoder/AudioDec_v1_symAD_libritts_24000_hop300_clean` |
 
 
 

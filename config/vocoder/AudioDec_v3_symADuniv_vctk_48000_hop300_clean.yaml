@@ -23,7 +23,7 @@ data:
 ###########################################################
 model_type: UnivNet
 train_mode: vocoder
-analyzer: exp/autoencoder/symADuniv_vctk_48000_hop300/checkpoint-500000steps.pkl
+analyzer: external/AudioDec/exp/autoencoder/symADuniv_vctk_48000_hop300/checkpoint-500000steps.pkl
 
 generator_params:
     in_channels: 64                       # Number of input channels.
@@ -42,7 +42,7 @@ generator_params:
     nonlinear_activation_params:          # Nonlinear activation paramters.
         negative_slope: 0.1
     use_weight_norm: true                 # Whether to apply weight normalization.
-    stats: stats/symADuniv_vctk_48000_hop300_clean.npy
+    stats: external/AudioDec/stats/symADuniv_vctk_48000_hop300_clean.npy
 
 discriminator_params:
     fft_sizes: [1024, 2048, 512]           # FFT sizes for each spectral discriminator.

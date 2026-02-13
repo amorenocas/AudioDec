@@ -67,7 +67,7 @@ fi
 
 # stage 1
 if echo ${stage} | grep -q 1; then
-    resume=exp/${tag_name}/checkpoint-${resumepoint}steps.pkl
+    resume=external/AudioDec/exp/${tag_name}/checkpoint-${resumepoint}steps.pkl
     echo "Resume from ${resume}"
     python codecTrain.py \
     -c ${config_name} \
@@ -81,7 +81,7 @@ if echo ${stage} | grep -q 2; then
     python codecTest.py \
     --subset ${subset} \
     --subset_num ${subset_num} \
-    --encoder exp/${autoencoder}/checkpoint-${encoder_checkpoint}steps.pkl \
-    --decoder exp/${tag_name}/checkpoint-${decoder_checkpoint}steps.pkl \
+    --encoder external/AudioDec/exp/${autoencoder}/checkpoint-${encoder_checkpoint}steps.pkl \
+    --decoder external/AudioDec/exp/${tag_name}/checkpoint-${decoder_checkpoint}steps.pkl \
     --output_dir output/${tag_name}
 fi
